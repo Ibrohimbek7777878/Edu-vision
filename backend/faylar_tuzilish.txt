@@ -1,0 +1,23 @@
+
+backend/
+├── venv/                   # Virtual muhit
+├── requirements.txt        # Kutubxonalar
+├── manage.py               # Boshqaruv fayli
+├── config/                 # Loyihaning asosiy sozlamalari (settings)
+│   ├── __init__.py
+│   ├── settings.py         # Asosiy sozlamalar
+│   ├── urls.py             # Asosiy linklar
+│   └── wsgi.py
+├── users/                  # APP: Foydalanuvchilar (Login, Register, Profile)
+│   ├── models.py           # CustomUser modeli
+│   ├── views.py
+│   └── serializers.py
+├── courses/                # APP: Kurslar, Videolar, Bo'limlar
+│   ├── models.py
+│   └── views.py
+├── payments/               # APP: Hamyon va To'lovlar
+│   ├── models.py
+│   └── views.py
+└── communication/          # APP: Chat va Xabarlar
+    ├── models.py
+    └── views.py
